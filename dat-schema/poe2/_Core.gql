@@ -3090,6 +3090,7 @@ type GrantedEffects {
   "Used as the ID for tables like GeometryAttack"
   SkillID: i32
   _: i32
+  "Hit effect: key into DamageHitEffects.Id, 0 for none"
   _: i32
   _: bool
   StatSet: GrantedEffectStatSets
@@ -3097,12 +3098,15 @@ type GrantedEffects {
   Audio: string
   CostTypes: [CostTypes]
   _: bool
+  "Indices into [StatSet] + AdditionalStatSets"
   _: [i32]
   _: i32
   SupportWeaponRestrictions: [WieldableClasses]
   _: string
   MinionType: MinionType
+  "Linear per-level growth of the first cost amount"
   _: f32
+  "Compound per-level growth of the first cost amount"
   _: f32
   _: i32
 }
