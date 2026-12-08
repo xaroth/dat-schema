@@ -3120,6 +3120,7 @@ type GrantedEffectsPerLevel {
   PvPDamageMultiplier: i32
   SoulGainPreventionDuration: i32
   AttackSpeedMultiplier: i32
+  "Delay in ms, at most Cooldown"
   _: i32
   _: i32
   _: i32
