@@ -1032,15 +1032,19 @@ type BuffTemplates {
   BuffDefinition: BuffDefinitions
   Buff_StatValues: [i32]
   AuraRadius: i32
+  "Aura target list, set with AuraRadius"
   _: [i32]
   _: [i32]
   BuffVisual: BuffVisuals
+  "Duration in seconds"
   _: f32
+  "Permanent: no duration"
   _: bool
   Stats: [Stats]
   _: i32
   _: i32
   _: bool
+  "Stat holding the duration in ms"
   _: Stats
   _: bool
 }
