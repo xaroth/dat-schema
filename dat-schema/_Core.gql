@@ -349,6 +349,7 @@ type Animation {
 
 type ApplyDamageFunctions {
   Id: string @unique
+  "Stat that enables the function; the Stats rows with IsApplyDamageFunctionStat"
   StatsKeys: [Stats]
   _: bool
 }
