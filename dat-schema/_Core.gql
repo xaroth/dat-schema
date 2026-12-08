@@ -179,7 +179,8 @@ type AddBuffToTargetVarieties {
   StatsKeys: [Stats]
   _: i32
   _: [i32]
-  _: i32
+  "Row key; GrantedEffects.SkillID when the action type is AddBuffToTarget. Not the row index"
+  Id: i32
   _: i32
   _: [i32]
 }
