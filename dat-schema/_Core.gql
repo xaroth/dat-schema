@@ -805,6 +805,7 @@ type BuffDefinitions {
   Maximum_StatsKey: Stats
   Current_StatsKey: Stats
   _: bool
+  "Groups buffs that are variants of one effect; 38 means the buff is in no group"
   _: i32
   BuffVisualsKey: BuffVisuals
   _: bool
@@ -832,6 +833,7 @@ type BuffDefinitions {
   _: bool
   Stats2: [Stats]
   GrantedFlags: [Stats]
+  "Always StatsKeys followed by Stats2"
   GrantedStats: [Stats]
   ConditionStats: [Stats]
   _: bool
@@ -840,6 +842,7 @@ type BuffDefinitions {
   _: bool
   _: bool
   _: Stats
+  "One value per MultiPartAchievement entry, same length"
   _: [i32]
   _: string
   _: [Stats]
