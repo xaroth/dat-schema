@@ -20,7 +20,7 @@ type NecropolisCraftBases {
 
 type NecropolisCraftingMods {
   Id: string
-  _: i32
+  IntId: i32 @unique
   Stats: [Stats]
   StatsValues: [i32]
   CraftingItemType: NecropolisCraftItemTypes
