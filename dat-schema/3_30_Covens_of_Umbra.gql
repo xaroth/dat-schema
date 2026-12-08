@@ -64,7 +64,7 @@ type AuguryRewardOutcomes {
   MinLevel: i32
   MaxLevel: i32
   _: [_]
-  _: [rid]
+  Mods: [Mods]
   Icon: string
   _: [_]
   _: bool
