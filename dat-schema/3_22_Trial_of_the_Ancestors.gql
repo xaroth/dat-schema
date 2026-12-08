@@ -160,6 +160,7 @@ type PassiveSkillTattoos {
 
 type PassiveSkillTattooTargetSets {
   Id: string
+  "Node kinds: 1 small Str, 2 small Dex, 3 small Int, 4 to 6 notable with +30 Str, Dex, Int, 7 keystone, 8 mastery, 9 ascendancy notable"
   Set: [i32]
   Name: string
   Qualifier: string
