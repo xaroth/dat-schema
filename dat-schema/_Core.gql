@@ -5786,7 +5786,8 @@ type SurgeTypes {
 }
 
 type TableCharge {
-  _: i32
+  "Row key; GrantedEffects.SkillID when the action type is TableCharge"
+  Id: i32
   _: f32
   _: f32
   _: bool
