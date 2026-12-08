@@ -6705,6 +6705,7 @@ type GemEffects {
   GrantedEffect2Hardmode: GrantedEffects
   SupportText: string
   SupportName: string
+  "In the order shown on the gem; tags with an empty Tag are not shown"
   GemTags: [GemTags]
   Consumed_ModsKey: Mods
   "Used by gem icon shader https://gist.github.com/zao/08878df57aba605e5fa1e6373f2dce02"
