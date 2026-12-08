@@ -6276,7 +6276,9 @@ type RogueExiles {
 # Added 0.2
 type RogueExileModBonuses {
   Mod: Mods @unique
+  "Stats given for the mod; local item stats are rewritten, mostly to main_hand_ stats"
   Stats: [Stats]
+  "One fixed value per entry in Stats"
   StatsValues: [i32]
 }
 
