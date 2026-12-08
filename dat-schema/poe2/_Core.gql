@@ -6811,7 +6811,8 @@ type SoulCoreStatCategories {
   Id: string @unique
   TargetItemClasses: [ItemClasses]
   Display: string @localized
-  _: i32
+  "ItemClassFlags enumerator; classes with this flag are added to TargetItemClasses; 8 means none"
+  ItemClassFlag: i32
 }
 
 # Added 0.4
