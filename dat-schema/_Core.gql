@@ -4216,7 +4216,7 @@ type MonsterVarieties {
   Part1_ModsKeys: [Mods]
   Part2_ModsKeys: [Mods]
   Endgame_ModsKeys: [Mods]
-  _: AchievementItems
+  _: rid
   _: i32
   _: i32
   Achievement: [AchievementItems]
