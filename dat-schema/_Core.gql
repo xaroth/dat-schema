@@ -1779,6 +1779,7 @@ type EvergreenAchievements {
 enum EvergreenAchievementTypes @indexing(first: 0) { _ }
 
 type ExecuteGEAL {
+  "Integer as text; GrantedEffects.SkillID when the action type is ExecuteGEAL"
   Id: string @unique
   MiscAnimated: [MiscAnimated]
   _: i32
