@@ -226,7 +226,7 @@ type AegisVariations {
   DefendsAgainstChaos: bool
   ActiveBuff: BuffDefinitions
   DepletedBuff: BuffDefinitions
-  _: BuffDefinitions
+  ValueBuff: BuffDefinitions
   AnimatedEffect: MiscAnimated
   _: [MiscAnimated]
 }
