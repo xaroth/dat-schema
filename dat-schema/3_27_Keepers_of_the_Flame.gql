@@ -76,7 +76,9 @@ type BrequelGraftInventoryLayout {
 }
 
 type BrequelGraftSkillStats {
+  "Stat on graft item mods"
   GraftStat: Stats @unique
+  "Stat the graft's skill receives in place of GraftStat"
   PlayerStat: Stats
 }
 
