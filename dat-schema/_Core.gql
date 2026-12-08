@@ -298,15 +298,12 @@ type AlternateSkillTargetingBehaviours {
 
 type AlternateTreeVersions {
   Id: string @unique
-  _: bool
-  _: bool
-  _: i32
-  _: i32
-  _: i32
-  _: i32
-  _: i32
-  _: i32
-  _: i32
+  SmallAttributeReplaced: bool
+  SmallNormalPassiveReplaced: bool
+  SmallAttributePassiveSkillAdditions: i32 @interval
+  SmallNormalPassiveSkillAdditions: i32 @interval
+  NotableAdditions: i32 @interval
+  NotableReplacementSpawnWeight: i32
   Name: string
 }
 
