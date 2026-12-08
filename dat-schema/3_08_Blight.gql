@@ -42,7 +42,8 @@ type BlightCraftingResults {
 
 type BlightCraftingTypes {
   Id: string @unique
-  _: i32
+  "Oil slots in the anoint window"
+  OilSlots: i32
   _: bool
   _: bool
 }
