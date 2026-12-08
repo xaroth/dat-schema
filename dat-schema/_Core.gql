@@ -7221,12 +7221,12 @@ type MinionType {
   Id: string @unique
   LimitStat: Stats
   ActiveCountStat: Stats
+  IsMinion: bool
   _: bool
+  FixedLimit: i32
+  IsUnlimited: bool
   _: bool
-  _: i32
-  _: bool
-  _: bool
-  _: bool
+  NoItemDrops: bool
   _: bool
   _: bool
   _: bool
