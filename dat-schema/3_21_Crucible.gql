@@ -14,7 +14,7 @@ type WeaponPassiveTreeBalancePerItemLevel {
 
 type WeaponPassiveTreeUniqueBaseTypes {
   UniqueBase: BaseItemTypes
-  _: i32
+  IntId: i32 @unique
 }
 
 type WeaponPassiveSkills {
