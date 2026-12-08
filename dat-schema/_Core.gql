@@ -2233,13 +2233,13 @@ type GrantedEffectQualityStats @tags(list: ["item:droptable"]) {
 type GrantedEffects {
   Id: string @unique
   IsSupport: bool
-  "This support gem only supports active skills with at least one of these types"
+  "This support gem only supports active skills with at least one of these types. When the list contains the ActiveSkillType rows OR, AND or NOT, it is a postfix expression over the other entries instead"
   AllowedActiveSkillTypes: [ActiveSkillType]
   SupportGemLetter: string
   Attribute: Attributes
   "This support gem adds these types to supported active skills"
   AddedActiveSkillTypes: [ActiveSkillType]
-  "This support gem does not support active skills with one of these types"
+  "This support gem does not support active skills with one of these types. When the list contains the ActiveSkillType rows OR, AND or NOT, it is a postfix expression over the other entries instead"
   ExcludedActiveSkillTypes: [ActiveSkillType]
   "This support gem only supports active skills that come from gem items"
   SupportsGemsOnly: bool
