@@ -2272,6 +2272,7 @@ type GrantedEffects {
 type GrantedEffectsPerLevel {
   GrantedEffect: GrantedEffects
   Level: i32
+  "Character level required at this gem level; whole numbers"
   PlayerLevelReq: f32
   CostMultiplier: i32
   StoredUses: i32
