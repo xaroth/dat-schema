@@ -7008,7 +7008,7 @@ type SupportGemSocketedVisualIdentity {
 }
 
 type TableCharge {
-  _: i32
+  Id: i32 @unique
   _: f32
   _: f32
   _: bool
