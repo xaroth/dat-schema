@@ -105,6 +105,7 @@ type ActiveSkills {
   HideOnWebsite: bool
   GrantedEffect: string
   _: bool
+  "Key of SkillTotemVariations.SkillTotemsKey; 24 is none"
   SkillTotemId: SkillTotems
   IsManuallyCasted: bool
   Input_StatKeys: [Stats]
@@ -113,6 +114,7 @@ type ActiveSkills {
   _: bool
   IsGem: bool
   SecondarySkillSpecificStats: [Stats]
+  "Key of SkillMineVariations.SkillMinesKey; 8 is none"
   SkillMine: i32
   AlternateSkillTargetingBehavioursKey: AlternateSkillTargetingBehaviours
   _: bool
