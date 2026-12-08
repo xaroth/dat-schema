@@ -6676,7 +6676,8 @@ type GameObjectTasksFromStats {
   GameObjectTask: GameObjectTasks
   _: i32
   _: bool
-  _: bool
+  "True when the task is a cosmetic effect"
+  IsCosmetic: bool
   _: bool
   _: bool
 }
