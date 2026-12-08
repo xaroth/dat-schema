@@ -4906,7 +4906,9 @@ type MonsterResistances {
   _: [i32]
   Fire3: [i32]
   _: [i32]
+  "One value per threshold in Fire5, same length"
   Fire4: [i32]
+  "Ascending thresholds starting at 0, one per Fire4 value"
   Fire5: [i32]
   Cold1: [i32]
   _: [i32]
@@ -4914,7 +4916,9 @@ type MonsterResistances {
   _: [i32]
   Cold3: [i32]
   _: [i32]
+  "One value per threshold in Cold5, same length"
   Cold4: [i32]
+  "Ascending thresholds starting at 0, one per Cold4 value"
   Cold5: [i32]
   Lightning1: [i32]
   _: [i32]
@@ -4922,7 +4926,9 @@ type MonsterResistances {
   _: [i32]
   Lightning3: [i32]
   _: [i32]
+  "One value per threshold in Lightning5, same length"
   Lightning4: [i32]
+  "Ascending thresholds starting at 0, one per Lightning4 value"
   Lightning5: [i32]
   Chaos1: [i32]
   _: [i32]
@@ -4930,7 +4936,9 @@ type MonsterResistances {
   _: [i32]
   Chaos3: [i32]
   _: [i32]
+  "One value per threshold in Chaos5, same length"
   Chaos4: [i32]
+  "Ascending thresholds starting at 0, one per Chaos4 value"
   Chaos5: [i32]
 }
 
