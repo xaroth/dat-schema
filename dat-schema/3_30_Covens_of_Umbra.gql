@@ -23,7 +23,7 @@ type AuguryFactions {
 
 type AuguryCardDialogue {
   Id: string
-  _: rid
+  Faction: AuguryFactions
   _: [NPCTextAudio]
   _: [NPCTextAudio]
   _: [NPCTextAudio]
