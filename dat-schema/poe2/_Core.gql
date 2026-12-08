@@ -4518,9 +4518,12 @@ type MinionType {
   ActiveCountStat: Stats
   _: bool
   _: bool
+  "Fixed maximum count when LimitStat is null"
   _: i32
+  "No count limit"
   _: bool
   _: bool
+  "False on the types with item drops (GenericUnlimitedMinionWithDrops)"
   _: bool
   _: bool
   _: bool
