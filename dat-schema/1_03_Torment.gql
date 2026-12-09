@@ -13,5 +13,6 @@ type TormentSpirits {
   PlayerPossessedMod: Mods
   Animation: MiscAnimated
   _: rid # All rows empty
-  _: Mods
+  "Equals PlayerPossessedMod where set"
+  PlayerPossessedMod2: Mods
 }
