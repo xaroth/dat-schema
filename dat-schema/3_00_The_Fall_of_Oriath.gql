@@ -35,6 +35,7 @@ type PantheonSouls @tags(list: ["item:itemized"]) {
   CapturedMonster: [MonsterVarieties]
   PanelLayout: PantheonPanelLayout
   CapturedMonsterDescription: string
-  _: i32
+  "PantheonPanelLayout.LeagueQuestFlag{n} of the god at this soul's step"
+  LeagueQuestFlag: i32
   QuestFlagDowngrade: QuestFlags
 }
