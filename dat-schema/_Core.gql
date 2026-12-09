@@ -1357,7 +1357,7 @@ type CraftingBenchOptions @tags(list: ["crafting"]) {
   SortCategory: CraftingBenchSortCategories
   ModType: ModType
   _: bool
-  _: i32
+  OptionGroup: i32
   _: Stats
   _: Stats
   _: Stats
