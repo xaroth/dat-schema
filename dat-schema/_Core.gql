@@ -7402,8 +7402,8 @@ type StatisticTrackingMicrotransactionsStatistics {
 
 # Added 3.20
 type StatsFromSkillStats {
-  StatChance: Stats
-  StatGuaranteed: Stats
+  SkillStat: Stats
+  GrantedStat: Stats
 }
 
 # Added 3.20
