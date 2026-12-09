@@ -6158,7 +6158,7 @@ enum WeaponArmourCommon @indexing(first: 0) { _ }
 
 type WeaponClasses {
   ItemClass: ItemClasses
-  _: i32
+  RangeMax: i32
 }
 
 enum WeaponDamageScaling @indexing(first: 0) { _ }
