@@ -7417,7 +7417,7 @@ type StatVisuals {
 type SummonedSpecificMonstersOnDeathStats {
   Id: Stats @unique
   Monster: SummonedSpecificMonstersOnDeath
-  _: bool
+  HasMonster: bool
   MapStat: Stats
 }
 
