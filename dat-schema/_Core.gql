@@ -244,8 +244,8 @@ type AlternatePassiveAdditions {
   StatsKeys: [Stats]
   Stat1Min: i32
   Stat1Max: i32
-  _: i32
-  _: i32
+  Stat2Min: i32
+  Stat2Max: i32
   _: i32
   _: i32
   PassiveType: [i32]
