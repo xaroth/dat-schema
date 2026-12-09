@@ -125,10 +125,13 @@ type BlightTowers {
   _: i32
   Tier: string
   Radius: i32
-  _: i32
+  "Tower family; same on every tier of a family, -1 on EmptyNode"
+  TowerType: i32
   SpendResourceAchievement: AchievementItems
   StatsKey: Stats
+  "Owner stats"
   StatsKeys: [Stats]
+  "Tower monster stat for StatsKeys at the same position"
   StatsKeys2: [Stats]
   _: bool
 }
