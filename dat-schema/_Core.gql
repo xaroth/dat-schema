@@ -4736,6 +4736,7 @@ type PassiveSkillFilterOptions {
 
 type PassiveSkillOverrides {
   Id: string
+  "Empty when AllocatedPassiveSkill is set"
   Name: string
   NodeIcon: string
   Stats: [Stats]
