@@ -4979,6 +4979,7 @@ type PassiveTreeExpansionJewelSizes {
 }
 
 type PassiveTreeExpansionSkills @tags(list: ["crafting"]) {
+  "Row index + 1 is the value of local_jewel_expansion_passive_node_index"
   PassiveSkillsKey: PassiveSkills
   Mastery_PassiveSkillsKey: PassiveSkills
   TagsKey: Tags
