@@ -1659,7 +1659,8 @@ type EclipseMods {
 }
 
 type EffectDrivenSkill {
-  _: i32
+  "Row key; GrantedEffects.SkillID when the action type is EffectDrivenAttack or EffectDrivenSpell"
+  Id: i32
   Animation: [MiscAnimated]
   _: [_] # All rows empty
   _: i32
