@@ -167,11 +167,13 @@ type AddBuffToTargetVarieties {
   BuffDefinitions: BuffDefinitions
   _: [i32]
   Stats1Keys: [Stats]
+  "Radius of the buff area; not values for Stats1Keys"
   Stat1Values: i32
-  _: i32
+  Id: i32 @unique
   _: i32
   Stat2Values: [i32]
   Stats2Keys: [Stats]
+  "Target list of the buff area"
   _: [i32]
   _: bool
 }
