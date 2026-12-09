@@ -4163,13 +4163,16 @@ type MonsterSpawnerOverrides {
 type MonsterTypes {
   Id: string @unique
   Accuracy: i32
+  "At most one of IsPlayerMinion, AltLife1 and AltLife2 is true"
   IsPlayerMinion: bool
   Armour: i32
   Evasion: i32
   EnergyShield: i32
   DamageSpread: i32
   Resistances: MonsterResistances
+  "At most one of IsPlayerMinion, AltLife1 and AltLife2 is true"
   AltLife1: bool
+  "At most one of IsPlayerMinion, AltLife1 and AltLife2 is true"
   AltLife2: bool
   BaseDamageIgnoresAttackSpeed: bool
 }
