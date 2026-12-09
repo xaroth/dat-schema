@@ -1278,7 +1278,9 @@ type ComponentAttributeRequirements @tags(list: ["item:def"]) {
 
 type ComponentCharges @tags(list: ["item:def"]) {
   BaseItemTypesKey: BaseItemTypes @ref(column: "Id") @unique
+  "Charge capacity before modifiers"
   MaxCharges: i32
+  "Charges used per use before modifiers"
   PerCharge: i32
   MaxCharges2: i32
   PerCharge2: i32
