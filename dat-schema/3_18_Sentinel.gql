@@ -85,7 +85,7 @@ type SentinelStorageLayout {
 
 type SentinelTaggedMonsterStats {
   TaggedStat: Stats
-  _: Stats
+  MonsterStat: Stats
   BuffTemplate: [BuffTemplates]
   RewardType1: GenericLeagueRewardTypes
   RewardType2: GenericLeagueRewardTypes
