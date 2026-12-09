@@ -11,14 +11,14 @@ type Shrines {
   _: i32
   Duration: i32
   ShrineSoundsKey: ShrineSounds
-  _: bool
+  IsPVPShrine: bool
   AchievementItemsKeys: [AchievementItems]
   IsPVPOnly: bool
   _: bool
   IsLesserShrine: bool
   Description: ClientStrings
   Name: ClientStrings
-  _: bool
+  IsRoyaleShrine: bool
   Mods: Mods
   MonsterPacks: [MonsterPacks]
   _: rid # All rows empty
