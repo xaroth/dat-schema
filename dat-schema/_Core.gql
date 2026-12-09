@@ -267,14 +267,14 @@ type AlternatePassiveSkills {
   _: i32
   _: i32
   SpawnWeight: i32
-  _: i32
+  ConquerorIndex: i32
   RandomMin: i32
   RandomMax: i32
   FlavourText: string
   DDSIcon: string @file(ext: ".dds")
   AchievementItemsKeys: [AchievementItems]
-  _: i32
-  _: i32
+  ConquerorVersion: i32
+  ConquerorSpawnWeight: i32
   NodeSounds: PassiveSkillTreeNodeSounds
 }
 
