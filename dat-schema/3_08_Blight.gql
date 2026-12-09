@@ -49,7 +49,9 @@ type BlightCraftingTypes {
 
 type BlightCoreNotablePassives {
   Passive: PassiveSkills
+  "Character stat for the node's slot; value is a PassiveSkillGraphId"
   Stat: Stats
+  "Local jewel stat for the node's slot; value is a PassiveSkillGraphId"
   JewelStat: Stats
 }
 
