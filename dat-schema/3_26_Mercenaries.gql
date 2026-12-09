@@ -19,7 +19,8 @@ type MercenaryBuilds {
   AIFile: string
   HASH16: u16
   Name: string
-  _: i32
+  "0 two-handed without off-hand, 1 one-handed without shield or quiver, 2 and 3 with shield or quiver"
+  WeaponConfiguration: i32
   IsInfamous: bool
   _: i32
   _: i32
