@@ -2838,6 +2838,7 @@ type GemEffects {
   AdditionalGrantedEffects: [GrantedEffects]
   _: bool
   _: bool
+  "Indices into [GrantedEffect] + AdditionalGrantedEffects"
   _: [i32]
   _: i32
   _: i32
