@@ -154,6 +154,7 @@ type PassiveSkillTattoos {
   Tattoo: BaseItemTypes
   Override: PassiveSkillOverrides
   Set: PassiveSkillTattooTargetSets
+  "0 Ngamahu, 1 Kitava, 2 Tukohama, 3 Rongokurai, 4 Tasalio, 5 Arohongui, 6 Ramako, 7 Hinekora, 8 Tawhoa, 9 Valako, 10 runegraft, 11 none. Not a row of AncestralTrialTribes"
   Tribe: i32
   OverrideType: PassiveSkillOverrideTypes
 }
