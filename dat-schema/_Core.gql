@@ -2235,6 +2235,7 @@ enum GrantedEffectGroups @indexing(first: 0) { _ }
 type GrantedEffectQualityStats @tags(list: ["item:droptable"]) {
   GrantedEffectsKey: GrantedEffects
   StatsKeys: [Stats]
+  "Per 1% quality, in 1/1000 of the stat at the same index in StatsKeys"
   StatsValuesPermille: [i32]
   _: [_] # All rows empty
   _: [_] # All rows empty
