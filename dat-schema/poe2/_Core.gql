@@ -4512,6 +4512,7 @@ type MinionStats {
   PlayerStat: [Stats]
   MinionType: [MinionType]
   MinionType2: [MinionType]
+  "True on every row limited to TotemMinion; the row also applies to totems"
   _: bool
   CompanionStat: bool
 }
