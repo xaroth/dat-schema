@@ -49,10 +49,10 @@ type AuguryPinnacleCards {
   Body1: string
   Art: string
   _: rid
-  _: [rid]
+  MapDeviceRecipes: [MapDeviceRecipes]
   _: rid
   Name: string
-  _: rid
+  AwardDisplay: AwardDisplay
   Body2: string
 }
 
