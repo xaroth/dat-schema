@@ -103,7 +103,7 @@ type LegionMonsterVarieties {
 }
 
 type LegionRanks {
-  _: i32
+  Rank: i32
   _: i32
   _: i32
   _: i32
