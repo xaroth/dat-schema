@@ -2441,6 +2441,7 @@ type GroundEffectTypes {
   Id: string @unique
   _: i32
   _: f32
+  "Art variation stat that selects the visual variant"
   Stat: Stats
   BuffDefinition1: BuffDefinitions
   BuffDefinition2: BuffDefinitions
