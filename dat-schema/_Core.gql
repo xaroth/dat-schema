@@ -1927,9 +1927,10 @@ type Flasks @tags(list: ["item:def"]) {
   Type: FlaskType
   LifePerUse: i32
   ManaPerUse: i32
-  "in 1/10 s"
+  "in 1/10 s; recovery time, or buff duration for utility flasks"
   RecoveryTime: i32
   BuffDefinitionsKey: BuffDefinitions
+  "One value per BuffDefinitionsKey.StatsKeys entry, same order"
   BuffStatValues: [i32]
   RecoveryTime2: i32
   BuffStatValues2: [i32]
