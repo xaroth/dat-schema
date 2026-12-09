@@ -1731,6 +1731,7 @@ type DamageCalculationTypes {
   KnockbackChanceStat: Stats
   Text: string
   StatContextFlags: VirtualStatContextFlags
+  "0 main hand, 1 off hand, 2 spell, 3 secondary, 4 thorns"
   Type: i32
   IsAttack: bool
   PhysicalStunMultiplierStat: Stats
