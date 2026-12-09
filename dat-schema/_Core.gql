@@ -2168,6 +2168,7 @@ type GeometryProjectiles {
 
 type GeometryTrigger {
   Id: i32
+  "The skill this trigger fires; the owning skill links here through GrantedEffects.SkillID"
   GrantedEffect: GrantedEffects @unique
   Animation: MiscAnimated
   _: i32
