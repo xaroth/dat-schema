@@ -5245,13 +5245,13 @@ enum QuestStateCalculation @indexing(first: 0) { _ }
 
 type QuestStaticRewards {
   QuestFlag: QuestFlags
-  _: i32
+  PassiveSkillPoints: i32
   StatsKeys: [Stats]
   StatValues: [i32]
   QuestKey: Quest
-  _: i32
+  AscendancyPoints: i32
   ClientStringsKey: ClientStrings
-  _: i32
+  PassiveRespecPoints: i32
   StatValuesHardmode: [i32]
   ClientStringHardmode: ClientStrings
   _: bool
