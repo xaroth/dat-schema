@@ -2877,9 +2877,11 @@ type GeometryAttack {
   Animation: [MiscAnimated] @unique
   HitEffect: [MiscAnimated]
   _: i32
+  "Shape: 1 circle, 2 sector, 3 rectangle, 4 ring"
   _: i32
   _: i32
   _: i32
+  "Rectangle width or ring inner radius"
   _: i32
   _: bool
   _: i32
@@ -2896,6 +2898,7 @@ type GeometryAttack {
   _: i32
   _: bool
   _: bool
+  "Arc angle in degrees"
   _: i32
   _: i32
   _: bool
