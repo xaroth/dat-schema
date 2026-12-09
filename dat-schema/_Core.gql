@@ -4752,7 +4752,7 @@ type PassiveSkillOverrides {
 type PassiveSkillOverrideTypes {
   Id: string
   CounterStat: Stats
-  _: bool
+  IsTattoo: bool
   _: bool
 }
 
