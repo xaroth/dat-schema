@@ -5085,7 +5085,9 @@ type MonsterVarieties {
   _: bool
   _: bool
   _: bool
+  "Range minimum (pair with the next column)"
   _: i32
+  "Range maximum"
   _: i32
   _: f32
   SinkEffect: string
@@ -5102,14 +5104,18 @@ type MonsterVarieties {
   _: i32
   _: i32
   InheritsFrom: [string]
+  "Range minimum (pair with the next column)"
   _: i32
+  "Range maximum"
   _: i32
   BossHealthBar: bool
   TauntGrantedEffect: GrantedEffects
   _: i32
   _: bool
   _: i32
+  "Range minimum (pair with the next column)"
   _: i32
+  "Range maximum"
   _: i32
   _: i32
   _: bool
