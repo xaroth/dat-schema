@@ -61,7 +61,8 @@ type IncursionRooms @tags(list: ["item:itemized"]) {
   ItemisedFlavourText: FlavourText
   _: string
   _: [Mods]
-  _: [Mods]
+  "Uber variant of Mods, parallel by position"
+  UberMods: [Mods]
   _: [Mods]
 }
 
