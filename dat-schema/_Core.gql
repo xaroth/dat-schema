@@ -188,6 +188,7 @@ type AddBuffToTargetVarieties {
 }
 
 type AdditionalLifeScaling {
+  "Value of set_additional_life_scaling_index in monster .ot files"
   IntId: i32
   ID: string
   DatFile: string @file(ext: ".dat")
