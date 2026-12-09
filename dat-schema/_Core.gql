@@ -2063,10 +2063,13 @@ type GeometryAttack {
   Animation: [MiscAnimated] @unique
   HitEffect: [MiscAnimated]
   _: i32
+  "1 circle, 2 sector, 3 rectangle, 4 ring"
+  Shape: i32
   _: i32
-  _: i32
-  _: i32
-  _: i32
+  "Radius of a circle or sector, outer radius of a ring, length of a rectangle"
+  Extent: i32
+  "Width of a rectangle, second radius of a ring"
+  Width: i32
   _: bool
   _: i32
   _: i32
@@ -2082,14 +2085,16 @@ type GeometryAttack {
   _: i32
   _: bool
   _: bool
-  _: i32
+  "Arc angle in degrees"
+  ArcAngle: i32
   _: i32
   _: bool
   _: i32
   _: bool
   BuffDefinition: BuffDefinitions
   BuffValues: [i32]
-  _: i32
+  "1 no sweep; 3 and 4 sweep in opposite directions"
+  SweepDirection: i32
   _: bool
   _: bool
   BuffVisual: BuffVisuals
