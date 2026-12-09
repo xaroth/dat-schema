@@ -5641,7 +5641,8 @@ type PassiveJewelSlots {
 # Added 0.5
 type PassiveJewelTransformations {
   Stat: Stats
-  _: i32
+  "Position of the pair within its Stat, from 0"
+  Index: i32
   BaseStat: Stats
   TransformedStat: Stats
 }
