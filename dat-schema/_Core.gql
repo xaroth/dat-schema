@@ -6633,6 +6633,7 @@ type DamageEffectVariations {
 
 # Added 3.20
 type DamageWhenHitEffects {
+  "Visual stat that enables the hit effect"
   Stat: Stats @unique
   HitEffect: DamageHitEffects
   _: bool
