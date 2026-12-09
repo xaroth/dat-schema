@@ -1789,14 +1789,18 @@ type DamageParticleEffects {
 type DefaultMonsterStats {
   DisplayLevel: string
   Damage: f32
+  "From GameConstants MonsterEvasionBase, Incremental and Improvement, rounded down"
   Evasion: i32
+  "From GameConstants MonsterAccuracyBase, Incremental and Improvement, rounded half up"
   Accuracy: i32
   MonsterLife: i32
   Experience: i32
   AllyLife: i32
+  "From GameConstants MonsterArmourBase, Incremental and Improvement, rounded down"
   Armour: i32
   Difficulty: i32
   MinionDamage: f32
+  "The Evasion curve with base and increment doubled, rounded down"
   EvasiveEvasion: i32
   AilmentThreshold: i32
   PoiseThreshold: i32
