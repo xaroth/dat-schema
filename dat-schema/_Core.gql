@@ -2318,13 +2318,16 @@ type GrantedEffectStatSetsPerLevel {
   AttackCritChance: i32
   BaseMultiplier: i32
   DamageEffectiveness: i32
+  "One per FloatStats entry: the FloatStatsValues value resolved to an integer for this level"
   BaseResolvedValues: [i32]
   AdditionalStatsValues: [i32]
+  "Every GrantedEffects row whose StatSet1 or StatSet2 is this StatSet, in row order"
   GrantedEffects: [GrantedEffects]
   AdditionalFlags: [Stats]
   FloatStats: [Stats]
   InterpolationBases: [EffectivenessCostConstants]
   AdditionalStats: [Stats]
+  "One per FloatStats entry, then one per AdditionalStats entry"
   StatInterpolations: [StatInterpolationTypes]
   FloatStatsValues: [f32]
 }
