@@ -1886,6 +1886,7 @@ type DestructiveDamageEffects {
   Id: string
   StatKeys1: [Stats]
   BuffDefinition: [BuffDefinitions]
+  "Stats set when the consume happens"
   StatKeys2: [Stats]
   StatKey3: Stats
   StatKey3Value: f32
