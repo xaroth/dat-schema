@@ -1459,7 +1459,7 @@ type DaemonSpawningData {
 }
 
 type DamageHitEffects {
-  Id: i32
+  Id: i32 @unique
   _: i32
   _: i32
   DamageEffectPC: [DamageEffectVariations] @unique
@@ -2240,13 +2240,13 @@ type GrantedEffectQualityStats @tags(list: ["item:droptable"]) {
 type GrantedEffects {
   Id: string @unique
   IsSupport: bool
-  "This support gem only supports active skills with at least one of these types"
+  "This support gem only supports active skills with at least one of these types. When the list contains the ActiveSkillType rows OR, AND or NOT, it is a postfix expression over the other entries instead"
   AllowedActiveSkillTypes: [ActiveSkillType]
   SupportGemLetter: string
   Attribute: Attributes
   "This support gem adds these types to supported active skills"
   AddedActiveSkillTypes: [ActiveSkillType]
-  "This support gem does not support active skills with one of these types"
+  "This support gem does not support active skills with one of these types. When the list contains the ActiveSkillType rows OR, AND or NOT, it is a postfix expression over the other entries instead"
   ExcludedActiveSkillTypes: [ActiveSkillType]
   "This support gem only supports active skills that come from gem items"
   SupportsGemsOnly: bool
@@ -2264,10 +2264,10 @@ type GrantedEffects {
   _: bool
   SupportWeaponRestrictions: [ItemClasses]
   RegularVariant: GrantedEffects
-  "Used as the ID for tables like GeometryAttack"
+  "Key into the parameter table of the skill's action type (ActiveSkills.ActionType), for example GeometryAttack, GeometryTrigger, ExecuteGEAL, EffectDrivenSkill, AddBuffToTargetVarieties; matches that table's key, not its row index"
   SkillID: i32
   _: i32
-  _: i32
+  HitEffect: DamageHitEffects @ref(column: "Id")
   _: bool
   StatSet1: GrantedEffectStatSets
   StatSet2: [GrantedEffectStatSets]
